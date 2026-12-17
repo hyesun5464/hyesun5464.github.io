@@ -98,6 +98,21 @@ APPS = [
             ("privacy.html", "개인정보처리방침", "privacy_policy.md"),
         ],
     },
+    {
+        "slug": "goyo",
+        "name": "고요",
+        "emoji": "&#9711;",
+        "tagline": "잠금화면에서 만나는 명언 한 문장",
+        "blurb": "화면을 켤 때마다 잠금화면 위에 오늘의 명언이 먼저 보이는 앱. "
+                 "옛 원전에서 직접 옮긴 문장을 하루 한 줄씩 건넵니다.",
+        "package": "com.dohae.goyo",
+        "repo": "goyo",
+        "hero": "#2b2a27",
+        "features": [],
+        "docs": [
+            ("privacy.html", "개인정보처리방침", "privacy-policy.md"),
+        ],
+    },
 ]
 
 # ---------------------------------------------------------------- 템플릿

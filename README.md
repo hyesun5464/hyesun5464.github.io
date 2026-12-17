@@ -27,6 +27,7 @@
 | 공통 | 웹사이트 (스토어 설정 → 연락처 세부정보) | `https://hyesun5464.github.io/` |
 | My Star | 개인정보처리방침 | `https://hyesun5464.github.io/my-star/privacy.html` |
 | 대사노트 | 개인정보처리방침 | `https://hyesun5464.github.io/daesa-note/privacy.html` |
+| 고요 | 개인정보처리방침 | `https://hyesun5464.github.io/goyo/privacy.html` |
 
 `app-ads.txt`는 앱마다 만들 필요가 없다. 같은 AdMob 퍼블리셔 ID를 쓰는 앱은
 루트의 파일 하나로 전부 인증된다.
